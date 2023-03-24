@@ -1,2 +1,3 @@
-## Iteration 1: # Design Hypothesis:
+# Iteration 1: Design Hypothesis:
+
 
