@@ -1,0 +1,3 @@
+Welcome to the Final Project wiki!
+
+My final project is an escape room game that is a challenging and immersive experience that transports players to a world of mystery and intrigue. Each room presents a unique set of puzzles and obstacles that players must solve in order to progress to the next room. The game is designed to test players' problem-solving skills, critical thinking abilities, observational skills, and ability to think outside the box. As they move through each room, players must use their observational skills to spot clues and hidden objects, and their creativity to come up with innovative solutions to complex problems. The ultimate goal of the game is to solve all the clues and finish the tasks to escape from the final room.
