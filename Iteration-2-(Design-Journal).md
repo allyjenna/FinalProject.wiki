@@ -24,7 +24,8 @@ The storyline deals with a player in a coma and they must try to regain their me
 * twist makes the ending more interesting because you realize something after completing the game 
 * twist at the end builds up the game 
 * better to not make it clear and more cryptic 
-* like a good movie , it shouldn’t tell you everything all the time and should leave things to the player to think of throughout 
+* like a good movie , it shouldn’t tell you everything all the time and should leave things to the player to think of throughout
+* nice to discover meaning of things once you figure out the purpose of the game
 
 
 # **Reflection on result of playtest:** What did you learn? If you were to continue working on the prototype, what changes would you make?
