@@ -24,8 +24,9 @@ The storyline deals with a player in a coma and they must try to regain their me
 * twist makes the ending more interesting because you realize something after completing the game 
 * twist at the end builds up the game 
 * better to not make it clear and more cryptic 
-* like a good movie , it shouldn’t tell you everything all the time and should leave things to the player to think of throughout
+* like a good movie, it shouldn’t tell you everything all the time and should leave things to the player to think of throughout
 * nice to discover meaning of things once you figure out the purpose of the game
 
 
 # **Reflection on result of playtest:** What did you learn? If you were to continue working on the prototype, what changes would you make?
+I learnt that I should keep the element of the twist in order to keep the game engaging and allow players to have the chance to wonder and hypothesize about the purpose throughout. I would find ways to allude to the idea in order to give subtle hints without giving too much away. Ideally, when the player completes the game, a lot of the things they saw throughout would gain a new sense of reasoning as to why it was what it was. This would add a whole new dimension to the game as even when it's over they are still uncovering different things that they missed that now make much more sense somewhat as psychological thrillers do. There should be a focus on elements in the game making sense so that when the game is over the player can understand more and not be confused on the connection with the game and the storyline. 
