@@ -5,6 +5,14 @@ Based on the previous playtest, I need to find ways for the narrative/story to m
 Will the subtle hints provide additional depth to the story and allow the player to make stronger connections to the rooms once the storyline is revealed? Once the narrative is revealed, will the subtle hints help players make connections between the story and the various rooms in the game?  By connecting these hints to specific rooms or puzzles, players can gain a deeper understanding of the story and its implications. By creating these connections between the story and the rooms in the game, will players feel a greater sense of satisfaction and engagement with the overall experience? Will this create a more immersive and cohesive game world, where the story and gameplay are intertwined in a meaningful way?
 
 # **Notes from playtest:**
-
+* ambiguity is good and leaves player curious 
+* once it’s explained at the end it all makes sense 
+* very clever and feels like a satisfying and solid ending 
+* makes sense if every time you unlock a room a pop up comes up triggering a memory like oh is this my home so help understand the story but don’t make it too obvious but adding that would make it much more clear 
+* don’t add back the rope once you completed the painting 
+* add more indication. feels too clustered and not coherent. 
+* maybe add  more personality to the player to make it make sense like some text cues 
+* maybe add narration to reinforce actions (ex: i put home into the key code… is this my home. chemical reactions, i seem to know what these chemicals are but why) 
 
 # **Reflection on result of playtest:** What did you learn? If you were to continue working on the prototype, what changes would you make?
+I learnt that in order to bolster the effect of the twist that I am going for, adding a narrative element throughout would be the most effective. This will really put an emphasis on certain aspects. The reason this is important as without it, the player will be focused on playing the game and not the narrative. Because of this, they won't question certain things such as why the rooms are so vastly different and just assume that is just how the game is. If I put an emphasis on the weirdness of the transitions between rooms, it forces the player to realize there is importance there and allows them to be curious to uncover why.
